@@ -1,0 +1,21 @@
+{
+  "name": "burnpedia-pin-planner",
+  "displayName": "Burnpedia Pin Planner",
+  "version": "1.0.0",
+  "description": "Plan a week of Pins for your blog, or turn one post into 5 Pins, with your own Burnpedia account: your boards, your queue and its suggested posting times. You approve every Pin before it is added to your queue.",
+  "author": {
+    "name": "Burnpedia",
+    "email": "support@burnpedia.app",
+    "url": "https://burnpedia.app"
+  },
+  "homepage": "https://burnpedia.app/developers/mcp",
+  "privacyPolicyUrl": "https://burnpedia.app/privacy",
+  "repository": "https://github.com/burnpedia/burnpedia-plugin",
+  "license": "MIT",
+  "keywords": [
+    "pin scheduler",
+    "content planning",
+    "bloggers",
+    "social media"
+  ]
+}

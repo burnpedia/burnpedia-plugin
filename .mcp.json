@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "burnpedia": {
+      "type": "http",
+      "url": "https://burnpedia.app/mcp"
+    }
+  }
+}

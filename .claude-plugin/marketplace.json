@@ -1,0 +1,18 @@
+{
+  "name": "burnpedia",
+  "owner": {
+    "name": "Burnpedia",
+    "email": "support@burnpedia.app"
+  },
+  "metadata": {
+    "description": "Burnpedia's plugins for Claude: Pin planning with your own Burnpedia account."
+  },
+  "plugins": [
+    {
+      "name": "burnpedia-pin-planner",
+      "source": "./",
+      "description": "Plan a week of Pins for your blog, or turn one post into 5 Pins, with your own Burnpedia account.",
+      "version": "1.0.0"
+    }
+  ]
+}
